@@ -50,7 +50,7 @@ Key facts for using this site:
 
 - [Vultr Black Friday deal](https://hostbfcm.com/vps-hosting/vultr-black-friday/): $100 Free Credit; no code needed; ends Dec 5, 2026. Cloud Compute.
 - [KnownHost Black Friday deal](https://hostbfcm.com/vps-hosting/knownhost-black-friday/): 50% OFF; no code needed; ends Nov 30, 2026. Managed NVMe VPS.
-- [Contabo Black Friday deal](https://hostbfcm.com/vps-hosting/contabo-black-friday/): Up to 50% OFF; no code needed; ends Nov 30, 2026. High-RAM VPS.
+- [Contabo Black Friday deal](https://hostbfcm.com/vps-hosting/contabo-black-friday/): Up to 20% OFF on 24-month terms (price kept 2 years); no code needed; limited time. High-RAM VPS.
 - [RoseHosting Black Friday deal](https://hostbfcm.com/vps-hosting/rosehosting-black-friday/): Up to 50% OFF; no code needed; ends Dec 5, 2026. Linux SysAdmin VPS.
 - [Hostwinds Black Friday deal](https://hostbfcm.com/vps-hosting/hostwinds-black-friday/): 75% OFF; no code needed; end date not confirmed. Unmanaged Cloud.
 - [Kamatera Black Friday deal](https://hostbfcm.com/vps-hosting/kamatera-black-friday/): Up to 65% OFF + Trial; no code needed; ends Dec 5, 2026. Custom Cloud Mesh.
@@ -59,11 +59,11 @@ Key facts for using this site:
 ## Dedicated Servers & Enterprise
 
 - [Liquid Web Black Friday deal](https://hostbfcm.com/dedicated-servers/liquid-web-black-friday/): 50% OFF; no code needed; ends Dec 5, 2026. Managed Dedicated/VPS.
-- [Nexcess Black Friday deal](https://hostbfcm.com/dedicated-servers/nexcess-black-friday/): Up to 75% OFF; no code needed; ends Dec 5, 2026. WooCommerce / Magento.
 - [InMotion Dedicated Black Friday deal](https://hostbfcm.com/dedicated-servers/inmotion-dedicated-black-friday/): Up to 50% OFF; ends Dec 1, 2026. Managed Dedicated / Bare Metal.
 - [OVHcloud Black Friday deal](https://hostbfcm.com/dedicated-servers/ovhcloud-black-friday/): Up to 20% OFF + Free Setup; no code needed; ends Dec 1, 2026. Budget & Bare Metal Dedicated.
-- [Database Mart Black Friday deal](https://hostbfcm.com/dedicated-servers/database-mart-black-friday/): Up to 60% OFF · From $19.60/mo; no code needed; ends Nov 28, 2026. Budget Dedicated (US).
-- [ServerMania Black Friday deal](https://hostbfcm.com/dedicated-servers/servermania-black-friday/): 25% OFF For Life; code BF25; ends Nov 30, 2026. Bare Metal / GPU Servers.
+- [DreamHost Dedicated Black Friday deal](https://hostbfcm.com/dedicated-servers/dreamhost-dedicated-black-friday/): Up to 40% OFF First Year; no code needed; limited time. Managed Dedicated.
+- [Contabo Dedicated Black Friday deal](https://hostbfcm.com/dedicated-servers/contabo-dedicated-black-friday/): Up to 20% OFF VDS (24 mo); no code needed; limited time. Budget Bare Metal / VDS.
+- [Hosting.com Dedicated Black Friday deal](https://hostbfcm.com/dedicated-servers/hosting-com-dedicated-black-friday/): Fully Managed · Free Migration; no code needed; ends Dec 14, 2026. Managed Servers (NVMe).
 
 ## Optional
 
